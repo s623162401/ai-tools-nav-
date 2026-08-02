@@ -1,0 +1,66 @@
+[
+  {
+    "slug": "ai-painting",
+    "name": "AI 绘画",
+    "icon": "🎨",
+    "description": "AI 图像生成、插画创作、图片编辑工具",
+    "keywords": ["AI绘画", "AI画画", "AI生成图片", "AI绘图", "文生图", "图片生成"],
+    "order": 1
+  },
+  {
+    "slug": "ai-writing",
+    "name": "AI 写作",
+    "icon": "✍️",
+    "description": "AI 文案生成、文章写作、内容创作助手",
+    "keywords": ["AI写作", "AI写文章", "AI文案", "AI内容创作", "写作助手"],
+    "order": 2
+  },
+  {
+    "slug": "ai-chat",
+    "name": "AI 对话",
+    "icon": "💬",
+    "description": "大语言模型、AI 聊天机器人、智能助手",
+    "keywords": ["AI对话", "AI聊天", "大模型", "ChatGPT", "聊天机器人"],
+    "order": 3
+  },
+  {
+    "slug": "ai-video",
+    "name": "AI 视频",
+    "icon": "🎬",
+    "description": "AI 视频生成、剪辑、数字人制作工具",
+    "keywords": ["AI视频", "AI生成视频", "AI剪辑", "数字人", "视频生成"],
+    "order": 4
+  },
+  {
+    "slug": "ai-coding",
+    "name": "AI 编程",
+    "icon": "💻",
+    "description": "AI 代码生成、编程助手、自动化开发工具",
+    "keywords": ["AI编程", "AI写代码", "AI代码", "编程助手", "代码生成"],
+    "order": 5
+  },
+  {
+    "slug": "ai-office",
+    "name": "AI 办公",
+    "icon": "📊",
+    "description": "AI PPT、文档处理、会议纪要、效率工具",
+    "keywords": ["AI办公", "AIPPT", "AI会议", "AI文档", "办公效率"],
+    "order": 6
+  },
+  {
+    "slug": "ai-audio",
+    "name": "AI 音频",
+    "icon": "🎵",
+    "description": "AI 音乐生成、语音合成、音频处理工具",
+    "keywords": ["AI音乐", "AI语音", "AI配音", "AI音频", "语音合成"],
+    "order": 7
+  },
+  {
+    "slug": "ai-marketing",
+    "name": "AI 营销",
+    "icon": "📢",
+    "description": "AI 营销文案、SEO优化、社交媒体运营工具",
+    "keywords": ["AI营销", "AI电商", "AI运营", "AI推广"],
+    "order": 8
+  }
+]
